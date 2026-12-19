@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.DS_Store
+
+target/
+*.war
+.idea/
+.vscode/
+*.iml
+src/main/resources/db.properties
